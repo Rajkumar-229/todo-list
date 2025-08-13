@@ -1,8 +1,4 @@
-# React + Vite
+# TODO List Using React and Tailwind Css
+A simple and responsive To-Do List application built with React.js, Tailwind CSS, and JavaScript that allows users to add, edit, delete, and mark tasks as complete. All tasks are stored in the browser’s LocalStorage, ensuring that the list is saved even after the page is refreshed or the browser is closed.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Skills Used: React.js · Tailwind CSS · JavaScript · LocalStorage API · Responsive Web Design
